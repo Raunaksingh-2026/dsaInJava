@@ -1,6 +1,6 @@
 package dataStructureAndAlgorithm.c_recursion;
 
-/*
+/**
 DSA - 23 : Sum of N Numbers Using Functional Recursion
 
 Approach:
@@ -16,7 +16,7 @@ Time Complexity  : O(n)
 Space Complexity : O(n) - Recursive call stack
 */
 
-public class DSA_23_RecursivelySumOfNNumber {
+public class DSA_23_NumberSumUsingFunctionalRecursion {
 
     public int recursiveSum(int n) {
 

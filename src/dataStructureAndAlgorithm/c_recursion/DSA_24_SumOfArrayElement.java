@@ -16,7 +16,7 @@ Time Complexity  : O(n)
 Space Complexity : O(n) - Recursive call stack
 */
 
-public class DSA_24_RecursivelySumOfArray {
+public class DSA_24_SumOfArrayElement {
 
     public int arraySum(int[] arr) {
         return currentSum(arr, arr.length - 1);

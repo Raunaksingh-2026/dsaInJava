@@ -13,7 +13,7 @@ Time Complexity  : O(n)
 Space Complexity : O(n) - Recursive call stack
 */
 
-public class DSA_22_RecursivelySumOfNNumbers {
+public class DSA_22_NumberSumUsingParameterizedRecursion {
 
     public int recursiveSum(int n) {
         return newSum(n, 0);
